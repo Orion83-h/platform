@@ -13,8 +13,7 @@ override.tf.json
 
 # Terragrunt files
 .terragrunt-cache/
-terragrunt.hcl
-!Environments/*/terragrunt.hcl
+!Environments/**/terragrunt.hcl
 
 # IDE
 .vscode/
