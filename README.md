@@ -129,10 +129,9 @@ kubectl get pods -A
 
 ## Remote State
 
-| Resource  | Name |
-|-----------|------|
-| S3 Bucket | `dev-eks-platform-state` |         
-  `staging-eks-platform-state` |
+| Resource | Name |
+|----------|------|
+| S3 Bucket | `dev-eks-platform-state` / `staging-eks-platform-state` |
 | DynamoDB Table | `eks-platform-locks` |
 
 ## Design Principles
