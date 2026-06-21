@@ -1,0 +1,57 @@
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+!example.tfvars
+.terraform/
+.terraform.lock.hcl
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terragrunt files
+.terragrunt-cache/
+terragrunt.hcl
+!Environments/*/terragrunt.hcl
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# Local development
+local/
+.env
+.env.local
+
+# Backup files
+*.bak
+*.backup
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Node (if used)
+node_modules/
+npm-debug.log
+
+# SSH keys
+*.pem
+*.pub
+!*.pub.example
